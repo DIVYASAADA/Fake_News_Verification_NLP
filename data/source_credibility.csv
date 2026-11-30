@@ -1,0 +1,30 @@
+domain,rating,note
+reuters.com,trusted,International news agency
+apnews.com,trusted,International news agency
+bbc.com,trusted,Public broadcaster
+bbc.co.uk,trusted,Public broadcaster
+thehindu.com,trusted,Established national newspaper
+indianexpress.com,trusted,Established national newspaper
+hindustantimes.com,trusted,Established national newspaper
+ndtv.com,trusted,Established news broadcaster
+timesofindia.indiatimes.com,trusted,Established national newspaper
+theguardian.com,trusted,Established newspaper
+nytimes.com,trusted,Established newspaper
+aljazeera.com,trusted,Established news broadcaster
+dw.com,trusted,Public broadcaster
+nature.com,trusted,Peer-reviewed science journal
+science.org,trusted,Peer-reviewed science journal
+who.int,trusted,World Health Organization
+nih.gov,trusted,Government health research agency
+cdc.gov,trusted,Government health agency
+pib.gov.in,trusted,Government of India press office
+gov.in,trusted,Government of India website
+nic.in,trusted,Government of India website
+theonion.com,satire,Satirical site; stories are jokes
+babylonbee.com,satire,Satirical site; stories are jokes
+thebeaverton.com,satire,Satirical site; stories are jokes
+worldnewsdailyreport.com,fake,Documented fabricated-story site
+empirenews.net,fake,Documented fabricated-story site
+nationalreport.net,fake,Documented fabricated-story site
+huzlers.com,fake,Documented fabricated-story site
+abcnews.com.co,fake,Impersonates a real news brand

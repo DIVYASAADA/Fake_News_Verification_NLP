@@ -1,0 +1,15 @@
+time,input_type,source,verdict,evidence,claims_checked,tone,words
+2026-11-28 11:51:11,YouTube link,https://youtube.com/shorts/_OkF9tAt0Q0?si=avhEavjJ5qGupZ48,REAL,High,0,Positive,279
+2026-11-28 11:52:26,YouTube link,https://youtube.com/shorts/_OkF9tAt0Q0?si=avhEavjJ5qGupZ48,REAL,High,0,Negative,15
+2026-11-30 08:17:57,YouTube link,https://youtu.be/owNygGkUjjk?si=QCXQ4ime9eWKlL4n,REAL,High,0,Negative,39
+2026-11-30 08:20:59,YouTube link,https://youtu.be/90YgCosDuU4?si=zdipuUjF4t-Cg-em,REAL,Low,4,Negative,714
+2026-11-30 08:29:45,PDF,Career_Compass_SRS_see.pdf,REAL,Low,4,Positive,2943
+2026-11-30 08:30:08,PDF,real_news_sample_chandrayaan3.pdf,REAL,High,0,Positive,181
+2026-11-30 08:34:18,YouTube link,https://youtube.com/shorts/_OkF9tAt0Q0?si=p6Cp9hp6lY2R0TA0,REAL,High,0,Positive,279
+2026-11-30 08:35:08,PDF,real_news_sample_chandrayaan3.pdf,REAL,High,0,Positive,181
+2026-11-30 08:47:41,YouTube link,https://youtube.com/shorts/_OkF9tAt0Q0?si=p6Cp9hp6lY2R0TA0,REAL,High,0,Positive,279
+2026-11-30 08:49:32,YouTube link,https://youtube.com/shorts/_OkF9tAt0Q0?si=p6Cp9hp6lY2R0TA0,REAL,Low,4,Positive,279
+2026-11-30 08:53:33,PDF,fake_news_sample.pdf,FAKE,Low,4,Negative,180
+2026-11-30 10:13:21,YouTube link,https://youtube.com/shorts/_OkF9tAt0Q0?si=p6Cp9hp6lY2R0TA0,REAL,High,0,Positive,279
+2026-11-30 10:24:50,PDF,fake_news_sample.pdf,FAKE,Low,4,Negative,180
+2026-11-30 11:18:13,YouTube link,https://www.youtube.com/live/Gl4-8rX0ySs?si=sQyoCuykk-oPtoc5,REAL,High,0,Positive,39
